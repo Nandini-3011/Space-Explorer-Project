@@ -116,7 +116,7 @@ nav a:hover{
                 inset 0 0 20px rgba(0, 162, 255, 0.2);
     filter: drop-shadow(0 0 15px rgba(0, 162, 255, 0.4));
 }
-@media (max-width: 1024px) {
+@media (max-width:900px) {
     header {
         padding: 15px 25px;
     }
