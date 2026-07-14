@@ -1,0 +1,96 @@
+body{
+    margin:0;
+    padding:0;
+}
+#bgvideo{
+    position: fixed;
+    top:0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+nav{
+    display:flex;
+    text-decoration: none;
+    justify-content: center;
+    font-size: 25px;
+    gap:70px;
+    padding:20px;
+}
+nav a{
+    text-decoration: none;
+    color:aliceblue;
+}
+nav a:link{
+    color:aliceblue;
+}
+nav a:hover{
+    color:blue;
+}
+nav a:active{
+    color:coral
+}
+nav a:visited{
+   font-weight:bold
+}
+.text{
+    position:absolute;
+    top:320px;
+    left:50px;
+    font-size: 30px;
+    color:whitesmoke;
+}
+.planet-count{
+    display:flex;
+    justify-content:space-around;
+    margin: 0;
+}
+.count{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    top:50px;
+}
+.count h1{
+    font-size:90px;
+    color:blue;
+    font-weight:300;
+}
+.count p{
+    font-size:40px;
+    color:white;
+    font-weight:bold;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top:320px;
+}
+.footer-links a {
+    color: #a3a8b4;
+    text-decoration: none;
+    font-size:35px;
+    transition: color 0.3s;
+}
+.footer-links a:hover {
+    color: #00a2ff;
+}
+@media(max-width:790px){
+    nav{
+        display:block;
+    }
+    .text{
+    width:90%;
+    left:20px;
+    top:180px;
+    }
+    .text h2{
+    font-size:40px;
+    }
+    .text p{
+    font-size:18px;
+}
+}

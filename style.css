@@ -1,0 +1,204 @@
+.planets-page{
+    background-image: url(planetss.jpg);
+    margin: 0;
+    color: white;
+    font-family:'Times New Roman', Times, serif;
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:rgba(0,0,0,0.5);
+}
+nav{
+    display:flex;
+    gap:35px;
+    margin-left:auto;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 30px;
+    justify-items: end;
+}
+nav a:hover{
+    color: #00BFFF;
+}
+.planets{
+    text-align: center;
+    padding: 40px;
+}
+.planets h1{
+    font-size: 50px;
+
+}
+.planets p{
+    font-size: 25px;
+    margin-bottom: 50px;
+}
+.planet-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    justify-items: center;
+}
+.planet{
+    text-align: center;
+}
+.planet img{
+    width: 260px;
+    height: 260px;
+    object-fit: contain;
+    transition: 0.3s;
+}
+.planet img:hover{
+    transform: scale(1.6);
+}
+.planet a{
+    text-decoration: none;
+    color: white;
+}
+.planet h3{
+    margin-top: 10px;
+    font-size: 28px;
+}
+.back-btn{
+    color:white;
+    text-decoration:none;
+    font-size:24px;
+    font-weight:bold;
+    color:white;
+    background:rgba(0,0,0,0.6);
+    padding:10px 18px;
+    border-radius:25px;
+    transition:0.3s;
+    z-index:1000;
+}
+.back-btn:hover{
+    background:#1E90FF;
+    transform:scale(1.05);
+}
+@keyframes planetGlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px) scale(0.92);
+        filter: blur(4px) brightness(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0) brightness(1);
+    }
+}
+
+.planet-container .planet {
+    opacity: 0;
+    animation: planetGlideIn 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), 
+                box-shadow 0.4s ease, 
+                filter 0.4s ease;
+}
+
+.planet-container .planet:nth-child(1) { animation-delay: 0.1s; }
+.planet-container .planet:nth-child(2) { animation-delay: 0.2s; }
+.planet-container .planet:nth-child(3) { animation-delay: 0.3s; }
+.planet-container .planet:nth-child(4) { animation-delay: 0.4s; }
+.planet-container .planet:nth-child(5) { animation-delay: 0.5s; }
+.planet-container .planet:nth-child(6) { animation-delay: 0.6s; }
+.planet-container .planet:nth-child(7) { animation-delay: 0.7s; }
+.planet-container .planet:nth-child(8) { animation-delay: 0.8s; }
+
+.planet-container .planet:hover {
+    transform: translateY(-12px) scale(1.05);
+    box-shadow: 0 0 30px rgba(0, 162, 255, 0.6), 
+                inset 0 0 20px rgba(0, 162, 255, 0.2);
+    filter: drop-shadow(0 0 15px rgba(0, 162, 255, 0.4));
+}
+@media (max-width: 1024px) {
+    header {
+        padding: 15px 25px;
+    }
+
+    nav a {
+        font-size: 24px;
+        margin-left: 15px;
+    }
+
+    .planet-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .planets h1 {
+        font-size: 40px;
+    }
+
+    .planets p {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav {
+        margin-left: 0;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .planet-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .planet img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .planet img:hover {
+        transform: scale(1.3); 
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 18px;
+        margin-left: 0;
+    }
+
+    .planets h1 {
+        font-size: 32px;
+    }
+
+    .planets p {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .planet img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .planet h3 {
+        font-size: 22px;
+    }
+
+    .back-btn {
+        font-size: 18px;
+        padding: 8px 14px;
+    }
+}
